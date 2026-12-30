@@ -1,6 +1,18 @@
 # Learn to Cloud Phase 3 Capstone: Journal API
 
-[![CI](https://github.com/im-marko/journal-starter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/im-marko/journal-starter/actions/workflows/ci.yml)
+[![CI](https://github.com/madebymarko/journal-starter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/madebymarko/journal-starter/actions/workflows/ci.yml)
+
+> **About this fork.** This is my work on the Learn to Cloud Phase 3 capstone. The course supplied the project
+> structure, database layer, tests and guides. I added:
+>
+> - `GET` and `DELETE` for a single entry, with 404 handling
+> - validated partial updates with a Pydantic model
+> - structured logging
+> - AI analysis of an entry: a strict JSON schema request, treatment of the entry as data rather than
+>   instructions, and checks for refused, empty or invalid responses
+>
+> I deployed it to AWS with Terraform in a later phase of the course.
+> To run it locally, follow [project setup](docs/02-project-setup.md).
 
 Welcome to [Learn to Cloud's](https://learntocloud.com) Phase 3 capstone. You will be guided to building a journal API with **FastAPI**, **PostgreSQL**, structured logging, input validation, and AI-powered entry analysis.
 
