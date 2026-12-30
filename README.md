@@ -11,7 +11,7 @@
 > - AI analysis of an entry: a strict JSON schema request, treatment of the entry as data rather than
 >   instructions, and checks for refused, empty or invalid responses
 >
-> It runs on AWS through my Terraform in [cloud-api](https://github.com/madebymarko/cloud-api).
+> I deployed it to AWS with Terraform in a later phase of the course.
 > To run it locally, follow [project setup](docs/02-project-setup.md).
 
 Welcome to [Learn to Cloud's](https://learntocloud.com) Phase 3 capstone. You will be guided to building a journal API with **FastAPI**, **PostgreSQL**, structured logging, input validation, and AI-powered entry analysis.
